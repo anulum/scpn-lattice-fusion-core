@@ -19,7 +19,7 @@ to this family and is listed first.
 ## Assets
 
 | Asset | Why it matters |
-|---|---|
+| --- | --- |
 | The family's non-claim of no anomalous nuclear process | the lattice-confinement field borders claims the group does not make; every surface must keep the declared physics to screened tunnelling as published, and no descriptor may be read as endorsing more |
 | `reactor-domain.json` | source of project identity; downstream projects bind to it, including the pin of the prepared registry release `1.1.0` |
 | `studio/portfolio-descriptor.json` | what the portfolio layer would ingest; must never overstate maturity |
@@ -47,7 +47,7 @@ to this family and is listed first.
 ## Misuse paths and mitigations
 
 | Misuse path | Mitigation |
-|---|---|
+| --- | --- |
 | Presenting the family as evidence for an anomalous process | the manifest's non-claims carry the explicit statement; README, ADR 0001 and every future model docstring repeat it; the validator enforces empty claims at `architecture_only` and evidence pointers afterwards |
 | Editing the descriptor or inventory to imply implemented capability | both files are generated; `--check` drift gates in pre-commit, preflight, and CI fail on any manual edit |
 | Adding a capability or claim without evidence | validator fails on non-empty `capabilities`/`claims` at `architecture_only` |
