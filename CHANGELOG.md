@@ -10,6 +10,11 @@ SCPN Lattice Fusion Core — CHANGELOG
 
 # Changelog
 
+Each release adds its notes below this paragraph. The older entries were written
+by hand.
+
+<!-- towncrier release notes start -->
+
 ## [Unreleased]
 
 ### Changed
@@ -99,7 +104,7 @@ SCPN Lattice Fusion Core — CHANGELOG
   CodeQL, pre-commit, security-audit and docs workflows on `main`, the
   AGPL-3.0-or-later licence, the commercial licence route and GitHub
   Sponsors, bound by a contract test; unearned services stay forbidden.
-- Repository established as the architecture-only Tier-0 device-family
+- Repository established as the architecture-only device-family
   repository for lattice-confinement fusion research (ADR 0001): the
   domain manifest pinning the prepared reactor registry release `1.1.0`
   with the namespaced extension configuration
